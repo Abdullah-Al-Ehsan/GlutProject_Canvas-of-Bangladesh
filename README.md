@@ -79,4 +79,4 @@ GlutProject_Canvas-of-Bangladesh/
 
 ## 👤 Author
 
-**Your Name** · [@Abdullah-Al-Ehsan](https://github.com/Abdullah-Al-Ehsan)
+· [@Abdullah-Al-Ehsan](https://github.com/Abdullah-Al-Ehsan)
